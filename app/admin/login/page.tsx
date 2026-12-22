@@ -3,7 +3,7 @@
 import React, { useState, useEffect } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
-import { Lock, Mail, ShieldCheck, ArrowRight, Loader2, Sparkles, AlertCircle } from "lucide-react";
+import { Lock, Mail, ArrowRight, Loader2, Sparkles, AlertCircle } from "lucide-react";
 import { authClient } from "@/lib/auth/client";
 
 export default function AdminLoginPage() {
@@ -50,17 +50,17 @@ export default function AdminLoginPage() {
 
   return (
     <div className="min-h-screen bg-[#070b12] text-white flex flex-col justify-center items-center px-4 py-12 relative overflow-hidden selection:bg-red-500 selection:text-white">
-  
+
 
       <div className="w-full max-w-md relative z-10">
-      
+
 
         {/* Card */}
         <div className="bg-[#0e1626]/90 border border-slate-800/80 rounded-2xl p-6 sm:p-8 shadow-2xl backdrop-blur-xl">
           <h1 className="text-2xl font-bold text-white tracking-tight text-center pb-4">
             Administrator Sign In
           </h1>
-        
+
 
           {/* Feedback messages */}
           {errorMsg && (
@@ -130,7 +130,7 @@ export default function AdminLoginPage() {
             </button>
           </form>
 
-  
+
         </div>
       </div>
     </div>
